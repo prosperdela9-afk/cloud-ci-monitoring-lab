@@ -22,3 +22,5 @@ jobs:
 
       - name: Run Python Application
         run: python app.py
+      - name: Echo Build Message
+        run: echo "Build started successfully!"
